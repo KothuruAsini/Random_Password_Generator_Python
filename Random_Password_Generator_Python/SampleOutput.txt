@@ -1,0 +1,23 @@
+Input:
+Enter password length: 8
+Choose character set for password from these:
+1. Digits
+2. Letters
+3. Special characters
+4. Exit
+Pick a number: 2
+
+Output:
+The random password is: AbCdEfGh
+
+Input:
+Enter password length: 12
+Choose character set for password from these:
+1. Digits
+2. Letters
+3. Special characters
+4. Exit
+Pick a number: 1
+
+Output:
+The random password is: 739482615048
